@@ -1,0 +1,203 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#000;
+color:#fff;
+}
+
+.navbar{
+display:grid;
+grid-template-columns:1fr auto 1fr;
+align-items:center;
+padding:25px 60px;
+}
+
+.logo{
+font-weight:600;
+}
+
+.nav-links{
+display:flex;
+justify-content:center;
+gap:35px;
+list-style:none;
+}
+
+.nav-links li{
+cursor:pointer;
+opacity:.6;
+transition:.3s;
+}
+
+.nav-links li:hover{
+opacity:1;
+}
+
+.nav-links .hh{
+color:#ff2c2c;
+opacity:1;
+}
+
+.hhh{
+display:flex;
+justify-content:flex-end;
+}
+
+.hhh input{
+background:transparent;
+border:1px solid #444;
+padding:8px 18px;
+border-radius:25px;
+color:#fff;
+outline:none;
+}
+
+
+.ll{
+text-align:center;
+margin-top:70px;
+}
+
+.ll h1{
+font-size:42px;
+font-weight:600;
+}
+
+.l1{
+width:70px;
+height:3px;
+background:#ff2c2c;
+margin:15px auto 25px;
+border-radius:5px;
+}
+
+
+.ta{
+display:flex;
+justify-content:center;
+gap:45px;
+}
+
+.ta span{
+cursor:pointer;
+opacity:.6;
+transition:.3s;
+}
+
+.ta span:hover{
+opacity:1;
+}
+
+.ta .active{
+color:#ff2c2c;
+opacity:1;
+}
+
+
+.menu1{
+width:65%;
+margin:70px auto;
+}
+
+.he{
+text-align:center;
+margin-bottom:40px;
+position:relative;
+}
+
+.he::before,
+.he::after{
+content:"";
+position:absolute;
+top:50%;
+width:80px;
+height:1px;
+background:#444;
+}
+
+.he::before{
+left:30%;
+}
+
+.he::after{
+right:30%;
+}
+
+.rr{
+display:grid;
+gap:30px;
+}
+
+.rrr{
+display:grid;
+grid-template-columns:80px 1fr auto;
+align-items:center;
+gap:20px;
+padding-bottom:20px;
+border-bottom:1px dashed #333;
+transition:.3s;
+}
+
+.rrr:hover{
+transform:scale(1.02);
+}
+
+.rrr img{
+width:80px;
+height:80px;
+border-radius:12px;
+object-fit:cover;
+}
+
+.o1 h3{
+font-size:15px;
+margin-bottom:6px;
+}
+
+.o1 p{
+font-size:13px;
+color:#aaa;
+}
+
+.he2{
+font-weight:600;
+}
+
+
+@media(max-width:768px){
+
+.navbar{
+grid-template-columns:1fr;
+gap:15px;
+text-align:center;
+}
+
+.hhh{
+justify-content:center;
+}
+
+.menu1{
+width:90%;
+}
+
+.he::before,
+.he::after{
+display:none;
+}
+
+.rrr{
+grid-template-columns:60px 1fr;
+}
+
+.he2{
+grid-column:2;
+}
+}
+
+
+
+
